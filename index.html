@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#221a0f">
+  <meta name="description" content="Kishan Gollamudi — Cloud & DevOps Engineer, AWS Certified Solutions Architect – Associate, specializing in Kubernetes, cloud architecture, TPU/GPU acceleration, SRE observability, and AI infrastructure.">
+  <meta property="og:title" content="Kishan Gollamudi | Cloud & DevOps Engineer · AI Infrastructure & Systems">
+  <meta property="og:description" content="AWS Certified Solutions Architect – Associate. Production Kubernetes, Terraform IaC, TPU/GPU LLM serving, RAG evaluation harnesses, and full-stack observability pipelines.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kishangollamudi.github.io/">
+  <title>Kishan Gollamudi | Cloud &amp; DevOps Engineer · AI Infrastructure &amp; Systems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Kishan Gollamudi",
+    "jobTitle": "Cloud & DevOps Engineer",
+    "url": "https://kishangollamudi.github.io/",
+    "email": "mailto:gnmskishan@gmail.com",
+    "sameAs": [
+      "https://github.com/KishanGollamudi",
+      "https://www.linkedin.com/in/gollamudi-kishan2498/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+
+  <main class="interface">
+    <section class="card" id="main-card" aria-labelledby="name">
+      <header class="card-topbar">
+        <nav class="quick-nav" aria-label="Section navigation">
+          <a href="#about-heading" data-nav="about-heading">About</a>
+          <a href="#experience-heading" data-nav="experience-heading">Experience</a>
+          <a href="#skills-heading" data-nav="skills-heading">Skills</a>
+          <a href="#projects-heading" data-nav="projects-heading">Projects</a>
+          <a href="#achievements-heading" data-nav="achievements-heading">Achievements</a>
+          <a href="#contact-actions" data-nav="contact-actions">Contact</a>
+        </nav>
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </header>
+
+      <!-- Centered Hero -->
+      <div class="hero">
+        <img class="profile-photo" src="profile.jpg" alt="Portrait of Kishan Gollamudi">
+        <h1 id="name">Kishan Gollamudi</h1>
+        <h2>Cloud &amp; DevOps Engineer | AI Infrastructure &amp; Systems</h2>
+
+        <!-- Centered, Larger Black/Grey AWS Shield Badge -->
+        <div class="cert-badge-wrap">
+          <!-- Replace # with your public Credly verification URL -->
+          <a class="aws-badge" id="aws-badge-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="AWS Certified Solutions Architect - Associate (SAA-C03)">
+            <svg class="aws-badge-icon" viewBox="0 0 64 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="awsDarkShield" x1="0" y1="0" x2="64" y2="72" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#43484f"/>
+                  <stop offset="50%" stop-color="#1e2125"/>
+                  <stop offset="100%" stop-color="#0d0f11"/>
+                </linearGradient>
+              </defs>
+              <path d="M32 3L57 12V33C57 49.5 46.2 61.8 32 69C17.8 61.8 7 49.5 7 33V12L32 3Z" fill="url(#awsDarkShield)" stroke="#8b929b" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M32 8.5L51.5 15.6V32.5C51.5 45.8 43 56.2 32 62.6C21 56.2 12.5 45.8 12.5 32.5V15.6L32 8.5Z" fill="none" stroke="#cbd5e1" stroke-opacity="0.32" stroke-width="1" stroke-linejoin="round"/>
+              <text x="32" y="33" fill="#f9fafb" font-family="Inter, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" letter-spacing="0.5">AWS</text>
+              <text x="32" y="45" fill="#d1d5db" font-family="Inter, sans-serif" font-size="7" font-weight="600" text-anchor="middle" letter-spacing="0.9">CERTIFIED</text>
+              <path d="M18 51.5C26 55.8 38 55.8 46 51.5" stroke="#d3af86" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <span class="aws-badge-text">
+              <span class="aws-badge-eyebrow">AWS Certified</span>
+              <span class="aws-badge-title">Solutions Architect – Associate</span>
+              <span class="aws-badge-meta">SAA-C03 · Verified</span>
+            </span>
+          </a>
+        </div>
+
+        <div class="hero-actions">
+          <a class="cta" href="mailto:gnmskishan@gmail.com">
+            Get in touch
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M5 15 15 5M6 5h9v9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <button class="project-btn project-btn-outline" type="button" id="copy-email-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            Copy Email
+          </button>
+          <a class="project-btn" href="https://linkedin.com/in/gollamudi-kishan2498" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            LinkedIn
+          </a>
+          <a class="project-btn" href="https://github.com/KishanGollamudi" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+
+      <!-- About Me -->
+      <section aria-labelledby="about-heading">
+        <h3 class="section-title" id="about-heading">About Me</h3>
+        <p class="bio" id="about-bio"></p>
+      </section>
+
+      <!-- Experience & Education -->
+      <section aria-labelledby="experience-heading">
+        <h3 class="section-title" id="experience-heading">Experience &amp; Education</h3>
+        <div class="timeline-grid" id="timeline-grid"></div>
+      </section>
+
+      <!-- Technical Proficiency -->
+      <section aria-labelledby="skills-heading">
+        <h3 class="section-title" id="skills-heading">Technical Proficiency</h3>
+        <div class="pillars-grid" id="pillars-grid"></div>
+      </section>
+
+      <!-- Featured Projects -->
+      <section aria-labelledby="projects-heading">
+        <h3 class="section-title" id="projects-heading">Featured Projects</h3>
+        <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Filter projects by domain"></div>
+        <div class="projects-container" id="projects-container"></div>
+      </section>
+
+      <!-- Key Achievements -->
+      <section aria-labelledby="achievements-heading">
+        <h3 class="section-title" id="achievements-heading">Key Achievements</h3>
+        <ul class="achievements" id="achievements-list"></ul>
+      </section>
+
+      <!-- Footer Contact Actions -->
+      <div class="actions" id="contact-actions">
+        <a class="cta" href="mailto:gnmskishan@gmail.com">
+          Get in touch
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 15 15 5M6 5h9v9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <a class="project-btn" href="https://linkedin.com/in/gollamudi-kishan2498" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          LinkedIn
+        </a>
+        <a class="project-btn" href="https://github.com/KishanGollamudi" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Architecture Diagram Modal -->
+  <div class="arch-modal" id="arch-modal" role="dialog" aria-modal="true" aria-labelledby="arch-modal-title" aria-hidden="true">
+    <div class="arch-dialog">
+      <div class="arch-dialog-header">
+        <div>
+          <h4 class="arch-dialog-title" id="arch-modal-title">Architecture</h4>
+          <p class="arch-dialog-subtitle" id="arch-modal-subtitle"></p>
+        </div>
+        <button class="arch-close" id="arch-close" type="button" aria-label="Close architecture modal">&times;</button>
+      </div>
+      <div class="arch-canvas" id="arch-canvas"></div>
+      <p class="arch-note" id="arch-note"></p>
+    </div>
+  </div>
+
+  <button class="scene-toggle" id="scene-toggle" type="button" aria-pressed="false">Pause 3D</button>
+  <div class="coordinates" aria-hidden="true">Cloud native &nbsp;·&nbsp; Always building</div>
+  <div class="toast" id="toast" role="status" aria-live="polite">Email copied: gnmskishan@gmail.com</div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script src="scene.js"></script>
+</body>
+</html>
